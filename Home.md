@@ -1,2 +1,2 @@
 Welcome to the SoftwareEngineering wiki!
-[test](Funktionale Anforderungen)
+[test](wiki/Funktionale Anforderungen)
