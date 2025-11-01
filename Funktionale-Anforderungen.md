@@ -1,3 +1,3 @@
 # Funktionale Anforderungen
 
-* Bau- und Sanierungsprojekte digital abgebildet und verwaltet werden könne
+* Bau- und Sanierungsprojekte können digital abgebildet und verwaltet werden
