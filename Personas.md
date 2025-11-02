@@ -1,19 +1,45 @@
 <details>
-<summary>Dr. Eva Diering (Kundin)</summary>
+<summary><b>Dr. Eva Diering (Kundin)</b></summary>
 Dr. Eva Diering (46) ist eine sehr erfolgreiche, selbstständige Unternehmensberaterin und lebt mit ihrem Mann Peter in einer modernen Stadtvilla am münsteraner Aasee. In ihrem Berufsleben ist Eva gewohnt, Entscheidungen auf Basis aktueller und aufbereiteter Daten zu treffen und hasst es, ihre wertvolle Zeit mit Nachfragen oder der Jagd nach Informationen zu verschwenden. Ihre knappe Freizeit verbringt sie gerne auf Fernreisen, welche sie akribisch plant um ihren Urlaub so gut wie möglich zu nutzen. Ihre hohen Ansprüche an Struktur und Effizienz in ihrem Berufsalltag und Privatleben überträgt sie auch auf die Dienstleister, mit denen sie zusammenarbeitet. Sie hat "Smart Builders" für eine Komplettsanierung des Dachgeschosses und der Außenfassade beauftragt. Ihr oberstes Ziel in Bezug auf das Bauprojekt ist Klarheit und Planungssicherheit. Ihre größte Frustration entsteht, wenn Projekte aufgrund von Planungsfehlern in Verzug geraten oder Informationen veraltet sind. Ihr Motto ist: "Ich bezahle für einen Generalunternehmer, weil ich mir keine Sorgen machen will. Ich brauche klare, schnelle Fakten, um meine eigenen Pläne entsprechend anpassen zu können."
+<br><br>
+<details>
+<summary><i>Beispielszenario Eva</i></summary>
+Es ist Montagnachmittag, und Dr. Eva Diering hat eine Stunde Zeit zwischen zwei Online-Meetings. Ihre Innenausstatterin fragt nach dem finalen Termin für die Übergabe des sanierten Dachgeschosses, da sie ihre eigenen Handwerker koordinieren muss. Sie öffnet das Smart Builders Portal auf ihrem Tablet. Sie wählt die Option für Kunden aus und gibt ohne sich zu registrieren ihre Auftragsnummer und ihren Nachnamen ein. Sofort erscheint eine visuell aufbereitete Projektseite. Ihr Blick fällt auf den Zeitstrahl für die Phase "Trockenbau". Sie sieht, dass der Abschluss wie geplant in drei Tagen erfolgen soll. Sie klickt auf den aktuellen Projektschritt "Installation der Dämmung" und sieht eine Beschreibung sowie mehrere Fotos, die Walter Wucher gestern Abend hochgeladen hat, welche den hohen Standard der Ausführung dokumentieren. Sie liest die aktuelle Statusmeldung und sieht, dass alles planmäßig läuft. Beruhigt schließt Eva das Portal und sendet den voraussichtlichen Termin an ihre Innenausstatterin. Danach fährt sie beruhigt mit ihrem nächsten Meeting fort.
+</details>
+</details>
+<br><br>
+<details>
+<summary><b>Sebastian Meyer (Projektkoordinator)</b></summary>
+Sebastian Meier (32) ist seit fünf Jahren kaufmännischer Angestellter bei Smart Builders und lebt mit seinem Hund Rantanplan in einer Mietwohnung in der Nähe der Firma. Privat spielt er leidenschaftlich gerne komplexe, mehrstündige Brettspiele, bei denen er oft die Rolle des "Spielleiters" übernimmt, um Regeln und Abläufe zu koordinieren. Er ist von Natur aus organisiert, detailorientiert und liebt es, wenn Prozesse reibungslos ineinandergreifen. Auf neue Technologien lässt er sich schnell ein und es macht ihm Spaß sich neue Funktionsweisen zu erarbeiten um eine Abläufe effizienter zu gestalten. Im Job ist er die zentrale Drehscheibe, die alle Informationen von verschiedenen Baustellen sammelt und Projektübergreifend organisiert - was ihm aktuell große Probleme bereitet. Die chaotische, manuelle Übertragung von Notizen und E-Mails in die Excel-Listen steht im krassen Gegensatz zu seinem Wunsch nach Ordnung. Er möchte ein System, das ihm hilft, Ordnung und Struktur in den Arbeitsalltag zu bringen, damit er seine Zeit nicht mehr mit reiner Dateneingabe, sondern mit wertschöpfender Koordination verbringen kann.
+<br><br>
+<details>
+<summary><i>Beispielszenario Sebastian</i></summary>
+Es ist 9:30 Uhr. Sebastian Meyer beginnt seinen Tag mit einem Kaffee am Schreibtisch. Anstatt wie früher eine Flut von E-Mails zu durchforsten, öffnet er das Webportal und loggt sich ein. In seiner Übersicht sieht er direkt, dass seit gestern von Walter und einem weiteren Handwerker insgesamt sechs Einträge aus zwei verschiedenen Projekten eingegangen sind. Die Handwerker haben jeweils ihren Fertigstellungsgrad aktualisiert und Fotos hochgeladen. Für das Projekt von Dr. Diering wählt er die Einträge von Walter aus und bestätigt sie. Er schreibt einen kurzen Zwischentitel ("Dachgeschoss-Dämmung fertiggestellt") und klickt auf "Für Kunden freigeben". Das System generiert daraufhin automatisch eine Benachrichtigung an die Kundin. Sebastian hat in zehn Minuten erreicht, wofür er früher über eine Stunde mit Excel und E-Mail-Korrespondenz benötigt hat. Nun kann er sich um die Materialkalkulation kümmern.
+</details>
+</details>
+<br><br> 
 </details>
 
 <details>
-<summary>Sebastian Meyer (Projektkoordinator)</summary>
-Sebastian Meier (32) ist seit fünf Jahren kaufmännischer Angestellter bei Smart Builders und lebt mit seinem Hund Rantanplan in einer Mietwohnung in der Nähe der Firma. Privat spielt er leidenschaftlich gerne komplexe, mehrstündige Brettspiele, bei denen er oft die Rolle des "Spielleiters" übernimmt, um Regeln und Abläufe zu koordinieren. Er ist von Natur aus organisiert, detailorientiert und liebt es, wenn Prozesse reibungslos ineinandergreifen. Auf neue Technologien lässt er sich schnell ein und es macht ihm Spaß sich neue Funktionsweisen zu erarbeiten um eine Abläufe effizienter zu gestalten. Im Job ist er die zentrale Drehscheibe, die alle Informationen von verschiedenen Baustellen sammelt und Projektübergreifend organisiert - was ihm aktuell große Probleme bereitet. Die chaotische, manuelle Übertragung von Notizen und E-Mails in die Excel-Listen steht im krassen Gegensatz zu seinem Wunsch nach Ordnung. Er möchte ein System, das ihm hilft, Ordnung und Struktur in den Arbeitsalltag zu bringen, damit er seine Zeit nicht mehr mit reiner Dateneingabe, sondern mit wertschöpfender Koordination verbringen kann. 
-</details>
-
-<details>
-<summary>Walter Wucher (Handwerker)</summary>
+<summary><b>Walter Wucher (Handwerker)</b></summary>
 Walter Wucher (58) ist ein hochqualifizierter Maurer- und Betonbaumeister, der seit vielen Jahren als Vorarbeiter für Smart Builders tätig ist. Er wohnt mit seiner Familie in einem kleinen Haus, das er größtenteils selbst gebaut und saniert hat. Sein Hobby ist die Restaurierung alter Motorräder in seiner Garage – ein Ausgleich zur täglichen Arbeit. Er liebt das Handwerk und hasst unnötigen Papierkram und technischen Smart-Schnickschnack. Sein Handy nutzt er ausschließlich zum Telefonieren. Walter ist ein Pragmatiker, der Wert auf klare Anweisungen und funktionale Werkzeuge legt. Sein größter beruflicher Stressfaktor ist das umständliche Zusammentragen von Dokumentationen und Berichten, oft erst nach der eigentlichen Arbeitszeit. Er ist nur bereit ein neues Webportal zu nutzen, wenn dieses ihm die zeitfressenden Telefonate zur Berichterstattung mit dem Innendienst erspart und auch nur, wenn er sich nicht zu lange mit der Funktionsweise der Software beschäftigen muss.
+<br><br>
+<details>
+<summary><i>Beispielszenario Walter</i></summary>
+Es ist 16:45 Uhr auf der Baustelle. Walter hat die Installation der Trägerbalken abgeschlossen und will seine Arbeit vor dem Feierabend schnell dokumentieren. Er nimmt sein Smartphone und öffnet die mobile Ansicht des Projektportals. Die Oberfläche ist großflächig und intuitiv gestaltet, sodass alle Funktionen einfach auswählbar sind. Er navigiert zum relevanten Projektschritt und setzt den Status von "In Arbeit" auf "Abgeschlossen". Anschließend klickt er auf "Foto hinzufügen". Er macht drei schnelle Fotos der abgeschlossenen Trägerkonstruktion und verknüpft diese damit mit dem Projektschritt. Ihm fällt auf, dass an einer Stelle eine kleine, aber wichtige Materiallieferung fehlt und gibt diese Information ebenfalls ein. Er überprüft kurz die Einträge und schickt es gesammelt ab. Der ganze Vorgang hat weniger als drei Minuten gedauert. Er kann die Baustelle verlassen, da er weiß, dass Sebastian im Innendienst alle notwendigen Informationen für die weitere Koordination hat.
+</details>
+</details>
+<br><br>
 </details>
 
 <details>
-<summary>Hanna Schmitz (Administratorin)</summary>
+<summary><b>Hanna Schmitz (Administratorin)</b></summary>
 Hanna Schmitz (24) hat gerade ihr Studium der Wirtschaftsinformatik abgeschlossen und ihren ersten richtiger Job als IT-Administrator bei Smart Builders angefangen. Sie ist hochmotiviert und ehrgeizig, aber auch sehr nervös was die neuen Verantwortungen mit sich bringen werden. Sie verbringt ihre Freizeit damit, ihre umfangreiche Sammlung alter Vinyl-Schallplatten akribisch zu katalogisieren und nimmt an einem wöchentlichen Buchclub teil, den sie sorgfältig vorbereitet. Beruflich ist ihr größtes Anliegen, dass ein neu eingeführtes Portal absolut fehlerfrei und intuitiv funktioniert. Sie möchte um jeden Preis verhindern, dass durch unbeabsichtigte Eingaben oder komplizierte Menüs Fehler entstehen, die zu Datenverlust oder falschen Kundeninformationen führen könnten – die Angst vor einem "Major Incident" im ersten Job ist groß. Ihre oberste Priorität ist daher ein benutzerfreundliches Design mit klaren Bestätigungsschritten und einfacher Nutzbarkeit, um die Fehlerquote zu minimieren.
+<br><br>
+<details>
+<summary><i>Beispielszenario Hanna</i></summary>
+Es ist Mittwochnachmittag. Hanna, noch etwas angespannt wegen ihres ersten großen Projekts, konzentriert sich auf die kritische Sicherheitslogik. Sie hat ein Testprojekt eingerichtet, das für den Kunden nur über eine Auftragsnummer und den Nachnamen zugänglich sein soll. Sie testet verschiedene Szenarien: Was passiert, wenn sie eine korrekte Auftragsnummer eingibt, aber den falschen Nachnamen? Das System muss ohne Fehlermeldung den Zugriff verweigern und darf keinen Hinweis darauf geben, ob die Auftragsnummer oder der Name falsch war, um Brute-Force-Angriffe zu verhindern. Weiterhin überprüft sie, dass in der Kundenansicht keine Schaltflächen auftauchen, die Innendienstberechtigungen benötigen. Nachdem alles ordnungsgemäß überprüft wurde, legt Hanna noch einen Benutzeraccount für den neuen Mitarbeiter an, welcher ab nächster Woche Sebastian bei der Projektkoordination unterstützen soll und gibt diesem die entsprechenden Berechtigungen. 
+</details>
+</details>
+<br><br>
 </details>
