@@ -1,1 +1,3 @@
 # Nicht funktionale Anforderungen
+* Login Informationen, insbesondere Passwörter, sollten nach OWASP Standard gesichert sein (https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html)
+* 
