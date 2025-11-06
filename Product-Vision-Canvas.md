@@ -1,6 +1,6 @@
 # **Vision:** "Echtzeit statt Excel"
 
-## PVC
+## Product Vision Canvas
 
 | Zielgruppe  | Bedürfnisse der Zielgruppe   | Key-Features  | Geschäftsmodell  |
 |---|---|---|---|
