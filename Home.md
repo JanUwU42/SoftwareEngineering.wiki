@@ -3,7 +3,7 @@ Welcome to the SoftwareEngineering wiki!
 
 [[Product Vision Canvas]]
 
-[[Personas]]
+[[Personas & Szenarien]]
 
 
 
