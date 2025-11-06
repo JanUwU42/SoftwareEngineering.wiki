@@ -5,7 +5,6 @@ Welcome to the SoftwareEngineering wiki!
 
 [[Personas]]
 
-[[User Stories]]
 
 
 ## Präsi
