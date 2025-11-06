@@ -1,7 +1,5 @@
 # **Vision:** 
-## Vision Ideen
 * "Echtzeit statt Excel"
-* "Projektfortschritt auf einen Blick"
 
 ## PVC
 
