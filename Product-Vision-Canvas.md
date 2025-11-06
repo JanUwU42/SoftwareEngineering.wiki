@@ -1,5 +1,4 @@
-# **Vision:** 
-* "Echtzeit statt Excel"
+# **Vision:** "Echtzeit statt Excel"
 
 ## PVC
 
