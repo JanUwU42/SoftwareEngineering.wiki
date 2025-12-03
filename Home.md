@@ -16,10 +16,22 @@ https://studmailwhsde-my.sharepoint.com/:p:/g/personal/jan_osing_studmail_w-hs_d
 [[Nicht funktionale Anforderungen]]
 
 ## Zwischenpräsentation 2
+### Präsi
 https://studmailwhsde-my.sharepoint.com/:p:/g/personal/jan_osing_studmail_w-hs_de/IQADSIOUIrzzS5YeISau9PjZAZz7qVnktTitIgqtlBobcB8?e=kxNGEd
 
+### Pages
 [[Anwendungsfalldiagramm]]
+
+[[Technologien]]
+
+[[Paketmanager Richtlinie]]
+
+[[Versionierung & Release]]
 
 [[Branching & Release Konzept]]
 
 ### Abschlusspräsentation
+### Präsi
+-
+### Pages
+-
