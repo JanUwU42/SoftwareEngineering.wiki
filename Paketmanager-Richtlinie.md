@@ -1,5 +1,3 @@
-# Paketmanager Richtlinie
-
 ## 1. Allgemeine Grundsätze
 ### Verwendung von pnpm
 
