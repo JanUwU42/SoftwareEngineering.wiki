@@ -26,8 +26,6 @@ https://studmailwhsde-my.sharepoint.com/:p:/g/personal/jan_osing_studmail_w-hs_d
 
 [[Paketmanager Richtlinie]]
 
-[[Versionierung & Release]]
-
 [[Branching & Release Konzept]]
 
 ### Abschlusspräsentation
