@@ -24,9 +24,6 @@ Wir verwenden **GitHub Flow**:
 ## Deployment & Releases (Vercel)
 Wir deployen mit **Vercel**:
 
-### Preview Deployments
-- Jede Pull Request erzeugt automatisch ein **Preview Deployment**.
-
 ### Production Deployment
 - Jeder Merge in `main` triggert automatisch ein **Production Deployment** zu Vercel.
 - Keine manuellen Schritte notwendig.
