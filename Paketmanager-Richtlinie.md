@@ -82,6 +82,9 @@ Neue Pakete oder Änderungen an Abhängigkeiten dürfen nicht direkt in den Main
 
 Einmal pro Quartal sollte ein "Dependency Update Day" durchgeführt werden. Hier sollte auch nochmal per `pnpm audit` auf Schwachstellen geprüft werden.
 
+### 4.2. SBOM / Transitive Abhängigkeiten
+Im Rahmen dieses Tages wird zudem das SBOM überprüft, um sicherzustellen, dass sich keine unerwünschten oder nicht konformen transitiven Abhängigkeiten in das Projekt eingeschlichen haben.
+
 ## 5. Entfernung von Paketen
 
 Ein Paket muss entfernt werden, wenn:
